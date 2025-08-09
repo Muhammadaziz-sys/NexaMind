@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png"
+        type="image/png">
+    <title>AI Nux</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1><span class="highlight">AI</span>Nux</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Next-Gen AI Assistant</h1>
+                <p>Boost your productivity with our advanced artificial intelligence solution</p>
+                <div class="cta-buttons">
+                    <button class="btn primary">Get Started</button>
+                    <button class="btn secondary">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="ai-animation">
+                    <div class="brain-container">
+                        <div class="brain">
+                            <div class="neuron n1"></div>
+                            <div class="neuron n2"></div>
+                            <div class="neuron n3"></div>
+                            <div class="neuron n4"></div>
+                            <div class="neuron n5"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Powerful Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Smart Conversations</h3>
+                    <p>Natural language processing that understands context and responds intelligently to your queries.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Machine Learning</h3>
+                    <p>Our AI constantly learns and improves from interactions to provide better assistance over time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Get instant responses with our high-performance AI processing engine.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure & Private</h3>
+                    <p>Your data remains protected with enterprise-grade security and privacy features.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="demo" class="demo">
+        <div class="container">
+            <h2>Try It Yourself</h2>
+            <div class="chat-container">
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message ai">
+                        <div class="message-content">
+                            <p>Hello! I'm your AI assistant. How can I help you today?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" id="user-input" placeholder="Type your message here...">
+                    <button id="send-button"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Pricing Plans</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="price-header">
+                        <h3>Basic</h3>
+                        <div class="price">$0<span>/month</span></div>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> 100 AI interactions</li>
+                        <li><i class="fas fa-check"></i> Basic response quality</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li class="unavailable"><i class="fas fa-times"></i> Custom training</li>
+                        <li class="unavailable"><i class="fas fa-times"></i> API access</li>
+                    </ul>
+                    <button class="btn secondary full-width">Start Free</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="price-header">
+                        <h3>Professional</h3>
+                        <div class="price">$29<span>/month</span></div>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Unlimited interactions</li>
+                        <li><i class="fas fa-check"></i> Premium response quality</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                        <li><i class="fas fa-check"></i> Basic custom training</li>
+                        <li class="unavailable"><i class="fas fa-times"></i> API access</li>
+                    </ul>
+                    <button class="btn primary full-width" id="premium-upgrade-btn">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="price-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">$99<span>/month</span></div>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Unlimited interactions</li>
+                        <li><i class="fas fa-check"></i> Highest quality responses</li>
+                        <li><i class="fas fa-check"></i> 24/7 dedicated support</li>
+                        <li><i class="fas fa-check"></i> Advanced custom training</li>
+                        <li><i class="fas fa-check"></i> Full API access</li>
+                    </ul>
+                    <button class="btn secondary full-width" id="enterprise-btn">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Your message"></textarea>
+                    </div>
+                    <button class="btn primary">Send Message</button>
+                </div>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4b22252d240b2a222a383822383f2a253f65282426">[qosimovm1411@gmail.com&#160;]</a></p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+998 90 202 16 86</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Uzbekistan, Andijon</p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2><span class="highlight">AI</span>Nux</h2>
+                    <p>Powering the future with intelligent solutions</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h3>Company</h3>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Resources</h3>
+                        <ul>
+                            <li><a href="#">Documentation</a></li>
+                            <li><a href="#">API</a></li>
+                            <li><a href="#">Status</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Legal</h3>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Security</a></li>
+                            <li><a href="#">Compliance</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 AI Assistant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Upgrade to Premium</h2>
+            
+            <div class="premium-features">
+                <h3>Premium Features Include:</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Unlimited AI interactions</li>
+                    <li><i class="fas fa-check-circle"></i> Advanced code generation</li>
+                    <li><i class="fas fa-check-circle"></i> Exclusive premium chat section</li>
+                    <li><i class="fas fa-check-circle"></i> Priority support</li>
+                </ul>
+            </div>
+            
+            <div class="payment-form">
+                <form id="premium-payment-form">
+                    <div class="form-group">
+                        <label for="cardholder-name">Cardholder Name</label>
+                        <input type="text" id="cardholder-name" required placeholder="John Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="card-number">Card Number</label>
+                        <div class="card-input-container">
+                            <input type="text" id="card-number" maxlength="19" required placeholder="xxxx xxxx xxxx xxxx">
+                            <div class="card-icons">
+                                <i class="fab fa-cc-visa"></i>
+                                <i class="fab fa-cc-mastercard"></i>
+                                <i class="fab fa-cc-amex"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="expiry-date">Expiry Date</label>
+                            <input type="text" id="expiry-date" required placeholder="MM/YY" maxlength="5">
+                        </div>
+                        <div class="form-group half">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" required placeholder="123" maxlength="4">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="billing-address">Billing Address</label>
+                        <input type="text" id="billing-address" required placeholder="123 Main St, City, Country">
+                    </div>
+                    
+                    <div class="payment-details">
+                        <div class="payment-amount">
+                            <span>Total:</span>
+                            <span class="price">$29.00</span>
+                        </div>
+                        <div class="payment-note">
+                            <p><i class="fas fa-lock"></i> Your payment is secure and encrypted</p>
+                            <p><small>This payment will be processed by AIAssistant Payment Services</small></p>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn primary full-width">Pay Now</button>
+                </form>
+            </div>
+            
+            <!-- Payment Success Message (initially hidden) -->
+            <div class="payment-success" style="display: none;">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Payment Successful!</h3>
+                <p>Thank you for upgrading to Premium!</p>
+                <p>Your payment to card: <span class="card-destination">5614 6827 1782 5246</span> has been processed.</p>
+                <p>You now have access to all premium features including:</p>
+                <ul>
+                    <li>Advanced AI code writing</li>
+                    <li>Exclusive premium chat section</li>
+                    <li>Unlimited interactions</li>
+                </ul>
+                <button class="btn primary full-width" id="continue-to-premium">Continue to Premium Experience</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Premium Chat Modal (for premium users) -->
+    <div id="premium-chat-modal" class="modal">
+        <div class="modal-content premium-chat-content">
+            <span class="close">&times;</span>
+            <div class="premium-header">
+                <h2><i class="fas fa-crown"></i> Premium AI Chat</h2>
+                <p>Access to advanced features including code generation</p>
+            </div>
+            
+            <div class="premium-chat-container">
+                <div class="chat-messages premium-chat-messages" id="premium-chat-messages">
+                    <div class="message ai">
+                        <div class="message-content">
+                            <p>Welcome to Premium Chat! I can help you with advanced tasks including code generation. What would you like me to do today?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input premium-chat-input">
+                    <input type="text" id="premium-user-input" placeholder="Ask me to generate code or help with complex tasks...">
+                    <button id="premium-send-button"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+            
+            <div class="premium-features-list">
+                <h3>Available Premium Commands:</h3>
+                <div class="command-list">
+                    <div class="command-item">
+                        <div class="command-name">Write code for:</div>
+                        <div class="command-description">Generate code for any programming task</div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name">Create function:</div>
+                        <div class="command-description">Generate specific functions with documentation</div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name">Debug:</div>
+                        <div class="command-description">Find and fix issues in your code</div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name">Explain:</div>
+                        <div class="command-description">Get detailed explanations of complex topics</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="./script.js"></script>
+</body>
+
+</html>
